@@ -1,0 +1,41 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start ERP app",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Set-Content -Path 'e:\\temp\\tasktest.txt' -Value 'task ok'"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "ERP Frontend",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": ["run", "dev", "--", "--host", "0.0.0.0"],
+			"options": {
+				"cwd": "${workspaceFolder}\\frontend"
+			},
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "ERP Backend",
+			"type": "shell",
+			"command": "node",
+			"args": ["server.js"],
+			"options": {
+				"cwd": "${workspaceFolder}\\backend"
+			},
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

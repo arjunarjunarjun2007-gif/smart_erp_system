@@ -1,0 +1,26 @@
+{
+  "name": "smart-college-erp-system",
+  "version": "1.0.0",
+  "description": "Smart ERP System for Colleges with Integrated AI Features",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+ "seed": "cd backend && npm run seed",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev",
+    "ai": "cd ai-service && python main.py"
+  },
+  "keywords": [
+    "college-erp",
+    "education",
+    "ai",
+    "machine-learning",
+    "react",
+    "nodejs",
+    "mongodb",
+    "fastapi"
+  ],
+  "author": "Smart ERP Engineering Team",
+  "license": "MIT"
+}
